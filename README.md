@@ -4,7 +4,7 @@
 
 Gratis. Fără reclame, fără abonament, fără cont.
 
-### 👉 [DESCARCĂ AICI](../../releases/latest)
+### 👉 [DESCARCĂ AICI](https://github.com/dragosrotaruu/my-car-app/releases/latest)
 
 ---
 
@@ -20,7 +20,7 @@ Nu trimite nimic nicăieri. Totul rămâne pe telefonul tău.
 
 ## Android — 2 minute
 
-1. Deschide [pagina de descărcare](../../releases/latest) **de pe telefon**
+1. Deschide [pagina de descărcare](https://github.com/dragosrotaruu/my-car-app/releases/latest) **de pe telefon**
 2. Apasă pe **MY-CAR.apk**
 3. Când telefonul te avertizează că fișierul nu vine dintr-un magazin:
    **Setări** → activează **Permite din această sursă** → **Înapoi** → **Instalează**
@@ -28,7 +28,7 @@ Nu trimite nimic nicăieri. Totul rămâne pe telefonul tău.
 
 Dacă ai internet lent, ia **MY-CAR-mic.apk** (19 MB în loc de 54) — merge pe orice telefon din ultimii 10 ani.
 
-Pașii cu poze, în [Instalare-Android.pdf](../../releases/latest).
+Pașii cu poze, în [Instalare-Android.pdf](https://github.com/dragosrotaruu/my-car-app/releases/latest).
 
 ---
 
@@ -38,7 +38,7 @@ Apple nu permite instalarea niciunei aplicații care nu a trecut prin ei. Ocolir
 
 Îți trebuie: un calculator cu Windows, cablul telefonului și cam o oră, prima dată.
 
-**Citește [Instalare-iPhone.pdf](../../releases/latest)** — are toți pașii și toate capcanele. Fișierul aplicației e **MY-CAR.ipa**.
+**Citește [Instalare-iPhone.pdf](https://github.com/dragosrotaruu/my-car-app/releases/latest)** — are toți pașii și toate capcanele. Fișierul aplicației e **MY-CAR.ipa**.
 
 > Semnătura gratuită ține 7 zile, dar AltStore o reînnoiește singur prin WiFi.
 
